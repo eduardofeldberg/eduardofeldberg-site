@@ -308,3 +308,8 @@ footer .redes{grid-column:3;justify-content:flex-end}
 
 /* Abertura mais alta (desktop) */
 @media(min-width:861px){.abertura{padding:clamp(5rem,10vw,8.5rem) 0 clamp(5rem,9vw,8rem);min-height:clamp(590px,43vw,880px)}}
+
+/* Sobre Mim: 4 fotos empilhadas */
+.sobre-fotos{display:flex;flex-direction:column;gap:2rem;margin:0 14px 14px 0}
+.sobre-fotos .sobre-foto{position:relative;top:auto;margin:0}
+.sobre-fotos .sobre-foto img{aspect-ratio:auto;object-fit:cover;height:auto;background:#000}
