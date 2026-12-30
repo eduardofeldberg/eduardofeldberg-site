@@ -307,4 +307,4 @@ footer .redes{grid-column:3;justify-content:flex-end}
 [hidden]{display:none!important}
 
 /* Abertura mais alta (desktop) */
-@media(min-width:861px){.abertura{padding:clamp(6rem,12vw,10rem) 0 clamp(6rem,11vw,9.5rem);min-height:clamp(640px,48vw,980px)}}
+@media(min-width:861px){.abertura{padding:clamp(5rem,10vw,8.5rem) 0 clamp(5rem,9vw,8rem);min-height:clamp(590px,43vw,880px)}}
