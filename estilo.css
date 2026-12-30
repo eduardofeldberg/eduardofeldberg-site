@@ -305,3 +305,6 @@ footer .redes{grid-column:3;justify-content:flex-end}
 .teoria-grid .leitura ol.motivos{margin-top:1.1rem}
 
 [hidden]{display:none!important}
+
+/* Abertura mais alta (desktop) */
+@media(min-width:861px){.abertura{padding:clamp(6rem,12vw,10rem) 0 clamp(6rem,11vw,9.5rem);min-height:clamp(640px,48vw,980px)}}
