@@ -67,7 +67,7 @@
   if(!q)return;
   function nz(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
   lis.forEach(function(li){li.__t=nz(li.getAttribute('data-t'));});
-  function f(){var v=nz(q.value).trim(),n=0;lis.forEach(function(li){var ok=!v||li.__t.indexOf(v)>-1;li.hidden=!ok;if(ok)n++;});c.textContent=v?(n+' de '+lis.length+' encontrados'):(lis.length+' itens');}
+  function f(){var v=nz(q.value).trim(),n=0;lis.forEach(function(li){var ok=!v||li.__t.indexOf(v)>-1;li.hidden=!ok;li.style.display=ok?'':'none';if(ok)n++;});c.textContent=v?(n+' de '+lis.length+' encontrados'):(lis.length+' itens');}
   q.addEventListener('input',f);f();
 })();
 </script>

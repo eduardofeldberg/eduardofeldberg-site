@@ -20,6 +20,6 @@ AddDefaultCharset UTF-8
   ExpiresActive On
   ExpiresByType image/jpeg "access plus 1 year"
   ExpiresByType image/svg+xml "access plus 1 year"
-  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType text/css "access plus 1 hour"
   ExpiresByType application/pdf "access plus 1 month"
 </IfModule>
