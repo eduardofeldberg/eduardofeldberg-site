@@ -1,0 +1,25 @@
+# Hostinger / Apache
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Redirect 301 /planilhaalugueloufinanciamento /diversos
+Redirect 301 /planilhadecriptos /diversos
+Redirect 301 /planilhadoprimopobre /diversos
+Redirect 301 /planilhadeaposentadoria /diversos
+Redirect 301 /planilhadeinvestimentos /diversos
+Redirect 301 /sobre-mim https://www.eduardofeldberg.com.br/#sobre
+Redirect 301 /aofundoumviolao https://www.eduardofeldberg.com.br/inquarto#ao-fundo-um-violao
+Redirect 301 /aomenosumahora https://www.eduardofeldberg.com.br/inquarto#ao-menos-uma-hora
+Redirect 301 /composies-de-eduardo-feldberg https://www.eduardofeldberg.com.br/inquarto#composicoes
+Options -Indexes
+AddDefaultCharset UTF-8
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/pdf "access plus 1 month"
+</IfModule>
